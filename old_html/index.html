@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ViewAnalytiR — YouTube Video Performance Analyzer</title>
+  <meta name="description" content="ViewAnalytiR is a YouTube Video Performance Analyzer built with R, Shiny, ggplot2, and machine learning algorithms as part of the AGI1252 Fundamentals of Data Science course." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">▶</span> ViewAnalytiR
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#abstract" class="nav-link">Abstract</a></li>
+        <li><a href="#objective" class="nav-link">Objective</a></li>
+        <li><a href="#architecture" class="nav-link">Architecture</a></li>
+        <li><a href="#methodology" class="nav-link">Methodology</a></li>
+        <li><a href="#modules" class="nav-link">Modules</a></li>
+        <li><a href="#techstack" class="nav-link">Tech Stack</a></li>
+        <li><a href="#team" class="nav-link">Team</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO / LANDING ═══════════════ -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg-effects">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-pattern"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badges animate-on-scroll">
+        <span class="badge badge-course">AGI1252 — Fundamentals of Data Science</span>
+        <span class="badge badge-dept">Department of AI &amp; Data Science</span>
+        <span class="badge badge-date">March 2026</span>
+      </div>
+      <h1 class="hero-title animate-on-scroll">
+        <span class="title-accent">View</span><span class="title-main">AnalytiR</span>
+      </h1>
+      <p class="hero-subtitle animate-on-scroll">YouTube Video Performance Analyzer</p>
+      <p class="hero-tagline animate-on-scroll">Data-driven insights for YouTube content creators using R</p>
+
+      <div class="hero-team animate-on-scroll">
+        <div class="team-label">Developed by</div>
+        <div class="team-names">
+          <span>Janani S</span>
+          <span class="dot-sep">·</span>
+          <span>Snega K</span>
+          <span class="dot-sep">·</span>
+          <span>Saranya S</span>
+          <span class="dot-sep">·</span>
+          <span>Pooja R</span>
+        </div>
+        <div class="guide-label">Under the guidance of <strong>Mrs. Bharathi M.E</strong></div>
+      </div>
+
+      <div class="hero-stats animate-on-scroll">
+        <div class="stat-card">
+          <span class="stat-number" data-target="4">0</span>
+          <span class="stat-label">Modules</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">ML Algorithms</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="5">0</span>
+          <span class="stat-label">Metrics Analyzed</span>
+        </div>
+        <div class="stat-card stat-card-text">
+          <span class="stat-icon">📊</span>
+          <span class="stat-label">R + Shiny Stack</span>
+        </div>
+      </div>
+
+      <a href="#abstract" class="scroll-cta">
+        <span>Explore Project</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABSTRACT ═══════════════ -->
+  <section id="abstract" class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-icon">📄</span>
+        <h2 class="section-title">Abstract</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="abstract-card animate-on-scroll">
+        <div class="abstract-decoration"></div>
+        <p>
+          YouTube is one of the largest video-sharing platforms in the world, generating massive amounts of user engagement data daily. This project, <strong>ViewAnalytiR</strong>, analyzes video performance based on key metrics such as <em>views, likes, comments, watch time,</em> and <em>engagement rate</em> using the R programming language.
+        </p>
+        <p>
+          The system applies comprehensive <strong>data preprocessing</strong>, <strong>statistical analysis</strong>, and <strong>machine learning</strong> techniques — including Linear Regression, Decision Trees, and Random Forest — to classify and predict video success. Visualizations are powered by <strong>ggplot2</strong> and <strong>Shiny</strong> dashboards, enabling interactive exploration of trends and patterns.
+        </p>
+        <p>
+          By combining multi-metric analysis with intelligent classification models, ViewAnalytiR helps content creators understand audience behavior and optimize their content strategies through actionable, <strong>data-driven insights</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ RESEARCH OBJECTIVE ═══════════════ -->
+  <section id="objective" class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-icon">🎯</span>
+        <h2 class="section-title">Research Objective</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="objective-callout animate-on-scroll">
+        <div class="callout-glow"></div>
+        <div class="callout-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#7c6af7" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/></svg>
+        </div>
+        <div class="callout-content">
+          <h3>Primary Objective</h3>
+          <p>
+            To design and develop a comprehensive <strong>YouTube Video Performance Analysis System</strong> using R that collects, preprocesses, and analyzes video metrics — including views, likes, comments, watch time, and engagement rate — through statistical techniques and machine learning models (Linear Regression, Decision Trees, Random Forest). The system identifies key factors contributing to video success and classifies videos as <em>High</em>, <em>Moderate</em>, or <em>Low</em> performing, presenting insights through interactive <strong>Shiny dashboards</strong> and ggplot2 visualizations to empower content creators with data-driven strategies.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SYSTEM ARCHITECTURE ═══════════════ -->
+  <section id="architecture" class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-icon">🏗️</span>
+        <h2 class="section-title">System Architecture</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="architecture-flow animate-on-scroll">
+        <div class="arch-node" data-step="1">
+          <div class="arch-icon">📥</div>
+          <div class="arch-label">Data Input</div>
+          <div class="arch-sub">YouTube API / CSV</div>
+        </div>
+        <div class="arch-arrow">
+          <svg viewBox="0 0 40 24" class="arrow-svg"><path d="M0 12 L30 12 M24 6 L30 12 L24 18" stroke="#7c6af7" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="arch-node" data-step="2">
+          <div class="arch-icon">📡</div>
+          <div class="arch-label">Data Collection Module</div>
+          <div class="arch-sub">Metadata Extraction</div>
+        </div>
+        <div class="arch-arrow">
+          <svg viewBox="0 0 40 24" class="arrow-svg"><path d="M0 12 L30 12 M24 6 L30 12 L24 18" stroke="#7c6af7" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="arch-node" data-step="3">
+          <div class="arch-icon">🔧</div>
+          <div class="arch-label">Preprocessing</div>
+          <div class="arch-sub">Cleaning &amp; Normalization</div>
+        </div>
+        <div class="arch-arrow">
+          <svg viewBox="0 0 40 24" class="arrow-svg"><path d="M0 12 L30 12 M24 6 L30 12 L24 18" stroke="#7c6af7" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="arch-node" data-step="4">
+          <div class="arch-icon">📊</div>
+          <div class="arch-label">Performance Analysis</div>
+          <div class="arch-sub">ML Classification</div>
+        </div>
+        <div class="arch-arrow">
+          <svg viewBox="0 0 40 24" class="arrow-svg"><path d="M0 12 L30 12 M24 6 L30 12 L24 18" stroke="#7c6af7" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="arch-node" data-step="5">
+          <div class="arch-icon">🔍</div>
+          <div class="arch-label">Engagement Detection</div>
+          <div class="arch-sub">Pattern Analysis</div>
+        </div>
+        <div class="arch-arrow">
+          <svg viewBox="0 0 40 24" class="arrow-svg"><path d="M0 12 L30 12 M24 6 L30 12 L24 18" stroke="#7c6af7" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="arch-node" data-step="6">
+          <div class="arch-icon">📈</div>
+          <div class="arch-label">Visualization &amp; Dashboard</div>
+          <div class="arch-sub">Shiny + ggplot2</div>
+        </div>
+        <div class="arch-arrow">
+          <svg viewBox="0 0 40 24" class="arrow-svg"><path d="M0 12 L30 12 M24 6 L30 12 L24 18" stroke="#7c6af7" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="arch-node arch-node-final" data-step="7">
+          <div class="arch-icon">💡</div>
+          <div class="arch-label">Insights Output</div>
+          <div class="arch-sub">Actionable Reports</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ RESEARCH METHODOLOGY ═══════════════ -->
+  <section id="methodology" class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-icon">🔬</span>
+        <h2 class="section-title">Research Methodology</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- 3 Pillars -->
+      <div class="pillars-grid animate-on-scroll">
+        <div class="pillar-card">
+          <div class="pillar-icon-wrap">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#2dd4bf" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          </div>
+          <h3 class="pillar-title">Multi-Metric Video Performance Analysis</h3>
+          <p class="pillar-desc">Comprehensive evaluation of video success through views, likes, comments, watch time, and computed engagement rates. Aggregates multiple dimensions into a holistic performance score.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon-wrap">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#7c6af7" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="pillar-title">Machine Learning Based Performance Prediction</h3>
+          <p class="pillar-desc">Employs Linear Regression, Decision Trees, and Random Forest models trained on historical metrics to predict and classify video performance into High, Moderate, and Low categories.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon-wrap">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#f472b6" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0022 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <h3 class="pillar-title">Engagement Pattern Identification Framework</h3>
+          <p class="pillar-desc">Detects behavioral viewing patterns by analyzing correlations between title semantics, video duration, upload timing, and audience interaction metrics to optimize strategy.</p>
+        </div>
+      </div>
+
+      <!-- Methodology Steps Timeline -->
+      <div class="steps-heading animate-on-scroll">
+        <h3>Methodology Steps</h3>
+      </div>
+      <div class="timeline animate-on-scroll">
+        <div class="timeline-line"></div>
+        <div class="timeline-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h4>Multi-Metric Video Data Analysis</h4>
+            <p>Collect and analyze views, likes, comments, watch time, and engagement rate across a comprehensive video dataset.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h4>Data Preprocessing &amp; Cleaning</h4>
+            <p>Handle missing values, normalize numeric features, format date/time fields, and structure raw data into tidy R datasets.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h4>Machine Learning-Based Performance Analysis</h4>
+            <p>Train and evaluate Linear Regression, Decision Trees, and Random Forest models to predict video performance outcomes.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h4>Engagement Pattern Identification</h4>
+            <p>Discover viewer behavior patterns and analyze how video titles, duration, and upload timing influence audience engagement.</p>
+          </div>
+        </div>
+        <div class="timeline-step">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h4>Visualization &amp; Insight Generation</h4>
+            <p>Build interactive Shiny dashboards with ggplot2 and plotly charts that translate complex analysis into actionable creator insights.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ MODULES ═══════════════ -->
+  <section id="modules" class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-icon">🧩</span>
+        <h2 class="section-title">Core Modules</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="modules-grid animate-on-scroll">
+        <!-- Module 1 -->
+        <div class="module-card">
+          <div class="module-number">01</div>
+          <div class="module-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2dd4bf" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </div>
+          <h3 class="module-title">YouTube Data Collection &amp; Integration</h3>
+          <ul class="module-features">
+            <li>Collects video title, views, likes, comments, upload date, subscriber count</li>
+            <li>Integrates datasets via YouTube API or CSV files</li>
+            <li>Performs data cleaning and preprocessing</li>
+            <li>Converts raw data to structured R datasets</li>
+          </ul>
+        </div>
+        <!-- Module 2 -->
+        <div class="module-card">
+          <div class="module-number">02</div>
+          <div class="module-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7c6af7" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><line x1="3" y1="20" x2="21" y2="20"/></svg>
+          </div>
+          <h3 class="module-title">Video Performance Analysis</h3>
+          <ul class="module-features">
+            <li>Calculates engagement rate, like-to-view ratio, comment activity</li>
+            <li>Applies statistical analysis techniques</li>
+            <li>Trains ML algorithms on historical video data</li>
+            <li>Classifies videos: <strong>High</strong> / <strong>Moderate</strong> / <strong>Low</strong> Performing</li>
+          </ul>
+        </div>
+        <!-- Module 3 -->
+        <div class="module-card">
+          <div class="module-number">03</div>
+          <div class="module-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f472b6" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3 class="module-title">Engagement Pattern Detection</h3>
+          <ul class="module-features">
+            <li>Identifies patterns in likes, comments, and shares</li>
+            <li>Detects factors influencing audience interaction</li>
+            <li>Analyzes title, duration, and upload time impact</li>
+            <li>Generates content strategy insights</li>
+          </ul>
+        </div>
+        <!-- Module 4 -->
+        <div class="module-card">
+          <div class="module-number">04</div>
+          <div class="module-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#facc15" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3 class="module-title">Visualization &amp; Insight Generation</h3>
+          <ul class="module-features">
+            <li>Powered by ggplot2, plotly, and Shiny dashboards</li>
+            <li>Interactive charts with filters and drilldowns</li>
+            <li>Performance trend visualization over time</li>
+            <li>Insight export and reporting capabilities</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ TECH STACK ═══════════════ -->
+  <section id="techstack" class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-icon">⚙️</span>
+        <h2 class="section-title">Tech Stack</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="tech-grid animate-on-scroll">
+        <div class="tech-badge"><span class="tech-icon">📊</span> R Programming</div>
+        <div class="tech-badge"><span class="tech-icon">📈</span> ggplot2</div>
+        <div class="tech-badge"><span class="tech-icon">📉</span> plotly</div>
+        <div class="tech-badge"><span class="tech-icon">🖥️</span> Shiny</div>
+        <div class="tech-badge"><span class="tech-icon">🤖</span> caret</div>
+        <div class="tech-badge"><span class="tech-icon">🌲</span> randomForest</div>
+        <div class="tech-badge"><span class="tech-icon">🌿</span> rpart</div>
+        <div class="tech-badge"><span class="tech-icon">🧹</span> tidyverse</div>
+        <div class="tech-badge"><span class="tech-icon">▶️</span> YouTube API / CSV</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ TEAM ═══════════════ -->
+  <section id="team" class="section">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-icon">👥</span>
+        <h2 class="section-title">Team Members</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="team-grid animate-on-scroll">
+        <div class="member-card">
+          <div class="member-avatar" style="--accent: #7c6af7;">JS</div>
+          <h4 class="member-name">Janani S</h4>
+          <p class="member-roll">Team Member</p>
+        </div>
+        <div class="member-card">
+          <div class="member-avatar" style="--accent: #2dd4bf;">SK</div>
+          <h4 class="member-name">Snega K</h4>
+          <p class="member-roll">Team Member</p>
+        </div>
+        <div class="member-card">
+          <div class="member-avatar" style="--accent: #f472b6;">SS</div>
+          <h4 class="member-name">Saranya S</h4>
+          <p class="member-roll">Team Member</p>
+        </div>
+        <div class="member-card">
+          <div class="member-avatar" style="--accent: #facc15;">PR</div>
+          <h4 class="member-name">Pooja R</h4>
+          <p class="member-roll">Team Member</p>
+        </div>
+      </div>
+      <div class="guide-card animate-on-scroll">
+        <div class="guide-avatar">BM</div>
+        <div class="guide-info">
+          <span class="guide-tag">Project Guide</span>
+          <h4 class="guide-name">Mrs. Bharathi M.E</h4>
+          <p class="guide-dept">Department of AI &amp; Data Science</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer id="footer" class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="footer-logo">▶ ViewAnalytiR</span>
+        <p>YouTube Video Performance Analyzer</p>
+      </div>
+      <div class="footer-info">
+        <p><strong>AGI1252</strong> — Fundamentals of Data Science using R</p>
+        <p>Department of AI &amp; Data Science · 2025 – 2026</p>
+        <p class="footer-guide">Guided by <strong>Mrs. Bharathi M.E</strong></p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ViewAnalytiR. Academic Project.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
